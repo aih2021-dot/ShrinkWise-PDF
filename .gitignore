@@ -1,0 +1,13 @@
+/.gradle/
+/.kotlin/
+/local.properties
+/build/
+/app/build/
+/.idea/
+*.iml
+captures/
+externalNativeBuild/
+/.cxx/
+/pdf original/
+/pdf compressed/
+/validation/
