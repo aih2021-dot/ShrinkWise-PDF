@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">ShrinkWise PDF</string>
     <string name="tagline">Offline PDF compression with safe and aggressive modes</string>
+    <string name="no_ads_promise">No ads. No sign-in. Offline.</string>
     <string name="language">Language</string>
     <string name="language_system">System</string>
     <string name="language_en">English</string>

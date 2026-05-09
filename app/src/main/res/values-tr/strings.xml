@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">ShrinkWise PDF</string>
     <string name="tagline">Güvenli ve agresif modlarla çevrimdışı PDF sıkıştırma</string>
+    <string name="no_ads_promise">Reklam yok. Giriş yok. Çevrimdışı.</string>
     <string name="language">Dil</string>
     <string name="language_system">Sistem</string>
     <string name="language_en">İngilizce</string>

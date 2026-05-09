@@ -1,6 +1,6 @@
 # ShrinkWise PDF
 
-ShrinkWise PDF is an offline Android PDF compressor built in Kotlin with Jetpack Compose. It uses the shared Android toolchain in `C:\Codex\Android` and keeps SDK, JDK, Gradle, and dependency caches outside the project.
+ShrinkWise PDF is an offline Android PDF compressor built in Kotlin with Jetpack Compose. It has no ads, no sign-in, and no cloud upload path for user documents. It uses the shared Android toolchain in `C:\Codex\Android` and keeps SDK, JDK, Gradle, and dependency caches outside the project.
 
 ## Build
 
@@ -23,6 +23,7 @@ The wrapper uses `file:///C:/Codex/Android/gradle/distributions/gradle-9.3.1-bin
 - State: MVVM with `AndroidViewModel`, `StateFlow`, and coroutines.
 - Storage: Android Storage Access Framework for selecting one or more PDFs and choosing an output folder.
 - Processing: background PDF work on `Dispatchers.IO`, sequential batch processing, progress reporting, cancellation support, and output validation before success.
+- Privacy posture: offline-first processing, no advertising surface, no account requirement, and original files preserved by default.
 - Development validation: `DevCompressionActivity` can be launched by ADB against app-specific external folders, making repeatable two-device tests possible without manual file-picker automation.
 
 ## Compression Pipeline

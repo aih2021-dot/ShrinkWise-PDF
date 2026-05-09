@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">ShrinkWise PDF</string>
     <string name="tagline">Автономное сжатие PDF с безопасными и агрессивными режимами</string>
+    <string name="no_ads_promise">Без рекламы. Без входа. Офлайн.</string>
     <string name="language">Язык</string>
     <string name="language_system">Системный</string>
     <string name="language_en">Английский</string>
